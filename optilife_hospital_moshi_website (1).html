@@ -1,0 +1,1705 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Optilife Hospital Moshi — 24/7 Multi-Specialty Healthcare | Pimpri-Chinchwad</title>
+  <meta name="description" content="Optilife Hospital Moshi in Pimpri-Chinchwad, Maharashtra. Rated 4.9★ on Google (55+ reviews). 24/7 Emergency & Trauma Care, ICU, Diagnostics, and Dr. Gokul Sadgir. Call 072197 37200." />
+
+  <!-- Typography: Plus Jakarta Sans + Inter + Lora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            royal: {
+              DEFAULT: '#0F4C81',
+              dark: '#0A355C',
+              deep: '#072642',
+              light: '#2563EB',
+              sky: '#EFF6FF',
+              mist: '#F4F8FC',
+            },
+            medred: {
+              DEFAULT: '#DC2626',
+              dark: '#B91C1C',
+              soft: '#FEF2F2',
+              border: '#FECACA',
+            },
+            hairline: '#E2E8F0',
+            ink: '#0F172A',
+            slatebody: '#475569',
+          },
+          fontFamily: {
+            sans: ['"Inter"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', '"Inter"', 'sans-serif'],
+            serif: ['"Lora"', 'Georgia', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html, body {
+      overflow-x: hidden;
+    }
+    body {
+      background-color: #FFFFFF;
+      color: #0F172A;
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hairline {
+      border: 1px solid #E2E8F0;
+    }
+
+    /* Slide-out Drawer Transitions */
+    .drawer-backdrop {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.28s ease;
+    }
+    .drawer-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .drawer-panel {
+      transform: translateX(-100%);
+      transition: transform 0.34s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .drawer-panel.open {
+      transform: translateX(0);
+    }
+
+    /* Search Overlay Transition */
+    .search-overlay {
+      transform: translateY(-100%);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.24s ease;
+    }
+    .search-overlay.open {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* FAQ Accordion */
+    .faq-body {
+      display: none;
+    }
+    .faq-item.active .faq-body {
+      display: block;
+    }
+    .faq-item.active .faq-plus {
+      transform: rotate(45deg);
+    }
+
+    /* Toast Notification */
+    .toast-el {
+      transform: translateY(16px);
+      opacity: 0;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .toast-el.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    /* Modal Backdrop */
+    .modal-backdrop {
+      background: rgba(7, 38, 66, 0.55);
+      backdrop-filter: blur(4px);
+    }
+
+    /* Subtle Hero Architectural Grid Pattern */
+    .hero-grid {
+      background-image:
+        linear-gradient(to right, rgba(255,255,255,0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.06) 1px, transparent 1px);
+      background-size: 44px 44px;
+    }
+
+    /* Subtle Dotted Texture for About Card */
+    .dot-pattern {
+      background-image: radial-gradient(rgba(15, 76, 129, 0.14) 1px, transparent 1px);
+      background-size: 16px 16px;
+    }
+  </style>
+</head>
+<body class="bg-white text-ink selection:bg-royal-sky selection:text-royal-dark">
+
+  <!-- =========================================================
+       2. STICKY HEADER WITH INLINE SVG LOTUS + RED CROSS LOGO
+       ========================================================= -->
+  <header class="sticky top-0 z-40 bg-medred/95 backdrop-blur-md border-b border-medred-dark text-white">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2 sm:gap-4">
+      <!-- Left: Hamburger Menu + Logo Lockup -->
+      <div class="flex items-center gap-2 sm:gap-3 min-w-0">
+        <button id="openDrawerBtn" type="button" aria-label="Open navigation menu"
+          class="p-2 rounded-lg border border-white/30 bg-white/10 hover:bg-white/20 text-white transition-colors shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5" />
+          </svg>
+        </button>
+
+        <a href="#top" class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+          <!-- Custom Inline SVG Lotus + Medical Red Cross Emblem -->
+          <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-lg bg-white p-0.5 flex items-center justify-center shrink-0 shadow-sm">
+            <svg class="w-8 h-8 sm:w-10 sm:h-10 shrink-0" viewBox="0 0 80 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M40 8L34.5 18" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round" />
+              <path d="M40 8L45.5 18" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round" />
+              <path d="M21 20L26.5 23" stroke="#DC2626" stroke-width="2" stroke-linecap="round" />
+              <path d="M59 20L53.5 23" stroke="#DC2626" stroke-width="2" stroke-linecap="round" />
+              <path d="M40 12C33 23 30 33 40 48C50 33 47 23 40 12Z" fill="#FFFFFF" stroke="#0F4C81" stroke-width="2.8" stroke-linejoin="round" />
+              <path d="M40 48C29 44 20 34 19 20C29 22 36 31 40 48Z" fill="#EFF6FF" stroke="#0F4C81" stroke-width="2.6" stroke-linejoin="round" />
+              <path d="M40 48C51 44 60 34 61 20C51 22 44 31 40 48Z" fill="#EFF6FF" stroke="#0F4C81" stroke-width="2.6" stroke-linejoin="round" />
+              <path d="M40 49C25 51 11 45 7 34C18 32 30 38 40 49Z" fill="#FFFFFF" stroke="#0F4C81" stroke-width="2.5" stroke-linejoin="round" />
+              <path d="M40 49C55 51 69 45 73 34C62 32 50 38 40 49Z" fill="#FFFFFF" stroke="#0F4C81" stroke-width="2.5" stroke-linejoin="round" />
+              <path d="M38.2 26.5H41.8V29.2H44.5V32.8H41.8V35.5H38.2V32.8H35.5V29.2H38.2V26.5Z" fill="#DC2626" />
+            </svg>
+          </div>
+          <div class="leading-none">
+            <div class="font-display text-xs sm:text-base font-extrabold tracking-[0.05em] sm:tracking-[0.06em] text-white uppercase whitespace-nowrap">Optilife Hospital</div>
+            <div class="flex items-center gap-1.5 mt-0.5 sm:mt-1">
+              <span class="w-3 sm:w-4 h-[1.5px] bg-white/80"></span>
+              <span class="text-[9px] sm:text-[10px] font-bold tracking-[0.16em] sm:tracking-[0.18em] text-white/90 uppercase">Moshi</span>
+              <span class="w-3 sm:w-4 h-[1.5px] bg-white/80"></span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Center: Desktop Nav -->
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-white/90">
+        <a href="#home" data-page-link="home" class="hover:text-white transition-colors">Home</a>
+        <a href="#about-page" data-page-link="about" class="hover:text-white transition-colors">About</a>
+        <a href="#doctors-page" data-page-link="doctors" class="hover:text-white transition-colors">Doctors</a>
+        <a href="#services" data-page-link="home" data-scroll-target="services" class="hover:text-white transition-colors">Specialties</a>
+        <a href="#team" data-page-link="home" data-scroll-target="team" class="hover:text-white transition-colors">Our Team</a>
+        <a href="#reviews" data-page-link="home" data-scroll-target="reviews" class="hover:text-white transition-colors">Reviews</a>
+        <a href="#faq" data-page-link="home" data-scroll-target="faq" class="hover:text-white transition-colors">FAQ</a>
+      </nav>
+
+      <!-- Right: Search + Book CTA -->
+      <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+        <button id="openSearchBtn" type="button" aria-label="Search departments and doctors"
+          class="p-2 rounded-lg border border-white/30 bg-white/10 hover:bg-white/20 text-white transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+          </svg>
+        </button>
+
+        <button type="button" data-open-modal
+          class="px-3 sm:px-4 py-2 sm:py-2.5 rounded-lg bg-white text-medred text-[11px] sm:text-sm font-bold hover:bg-royal-sky transition-colors shadow-sm whitespace-nowrap">
+          <span class="sm:hidden">Book</span>
+          <span class="hidden sm:inline">Book Appointment</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       2A. SLIDE-OUT MULTI-LEVEL NAVIGATION DRAWER
+       ========================================================= -->
+  <div id="drawerBackdrop" class="drawer-backdrop fixed inset-0 z-50 bg-royal-deep/45 backdrop-blur-[2px]"></div>
+  <aside id="drawerPanel" aria-label="Main navigation drawer"
+    class="drawer-panel fixed top-0 left-0 bottom-0 z-50 w-full max-w-sm bg-white border-r border-hairline flex flex-col justify-between overflow-y-auto">
+    <div class="p-6">
+      <div class="flex items-center justify-between pb-5 border-b border-hairline">
+        <div class="flex items-center gap-2.5">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 80 64" fill="none">
+            <path d="M40 12C33 23 30 33 40 48C50 33 47 23 40 12Z" fill="#FFFFFF" stroke="#0F4C81" stroke-width="3" />
+            <path d="M40 48C29 44 20 34 19 20C29 22 36 31 40 48Z" fill="#EFF6FF" stroke="#0F4C81" stroke-width="2.8" />
+            <path d="M40 48C51 44 60 34 61 20C51 22 44 31 40 48Z" fill="#EFF6FF" stroke="#0F4C81" stroke-width="2.8" />
+            <path d="M38 26.5H42V29.5H45V33.5H42V36.5H38V33.5H35V29.5H38V26.5Z" fill="#DC2626" />
+          </svg>
+          <div>
+            <div class="font-display text-sm font-extrabold uppercase tracking-wider text-royal">Optilife Hospital</div>
+            <div class="text-[10px] font-bold uppercase tracking-[0.16em] text-medred">Moshi · Open 24/7</div>
+          </div>
+        </div>
+        <button id="closeDrawerBtn" type="button" aria-label="Close menu" class="p-1.5 rounded-md text-slatebody hover:text-ink hover:bg-royal-sky">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="mt-5 space-y-1 text-sm font-medium">
+        <a href="#home" data-page-link="home" class="drawer-link block px-3 py-2.5 rounded-md text-ink hover:bg-royal-sky hover:text-royal transition-colors">Home</a>
+        <a href="#about-page" data-page-link="about" class="drawer-link block px-3 py-2.5 rounded-md text-ink hover:bg-royal-sky hover:text-royal transition-colors">About Optilife Hospital</a>
+        <a href="#doctors-page" data-page-link="doctors" class="drawer-link block px-3 py-2.5 rounded-md text-ink hover:bg-royal-sky hover:text-royal transition-colors">Our Doctors</a>
+
+        <!-- Multi-level Specialties Submenu -->
+        <div class="border-y border-hairline my-2 py-1">
+          <button type="button" data-submenu="specSubmenu"
+            class="submenu-toggle w-full flex items-center justify-between px-3 py-2.5 rounded-md text-ink hover:bg-royal-sky hover:text-royal transition-colors">
+            <span>Specialties &amp; Facilities</span>
+            <svg class="w-4 h-4 text-slatebody transition-transform" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+            </svg>
+          </button>
+          <div id="specSubmenu" class="hidden pl-5 pr-2 pb-2 space-y-1 text-xs text-slatebody">
+            <a href="#services" data-page-link="home" data-scroll-target="services" class="drawer-link block py-1.5 hover:text-royal">24/7 Emergency &amp; Trauma Bay</a>
+            <a href="#services" data-page-link="home" data-scroll-target="services" class="drawer-link block py-1.5 hover:text-royal">ICU &amp; Critical Care</a>
+            <a href="#services" data-page-link="home" data-scroll-target="services" class="drawer-link block py-1.5 hover:text-royal">General &amp; Laparoscopic Surgery</a>
+            <a href="#services" data-page-link="home" data-scroll-target="services" class="drawer-link block py-1.5 hover:text-royal">Orthopedics &amp; Joint Care</a>
+            <a href="#services" data-page-link="home" data-scroll-target="services" class="drawer-link block py-1.5 hover:text-royal">Maternity &amp; Private Recovery Suites</a>
+            <a href="#services" data-page-link="home" data-scroll-target="services" class="drawer-link block py-1.5 hover:text-royal">Diagnostic Imaging &amp; Pathology Lab</a>
+          </div>
+        </div>
+
+        <a href="#team" data-page-link="home" data-scroll-target="team" class="drawer-link block px-3 py-2.5 rounded-md text-ink hover:bg-royal-sky hover:text-royal transition-colors">Our Team</a>
+        <a href="#reviews" data-page-link="home" data-scroll-target="reviews" class="drawer-link block px-3 py-2.5 rounded-md text-ink hover:bg-royal-sky hover:text-royal transition-colors">Verified 4.9★ Reviews</a>
+        <a href="#updates" data-page-link="home" data-scroll-target="updates" class="drawer-link block px-3 py-2.5 rounded-md text-ink hover:bg-royal-sky hover:text-royal transition-colors">Health Camps &amp; Updates</a>
+        <a href="#faq" data-page-link="home" data-scroll-target="faq" class="drawer-link block px-3 py-2.5 rounded-md text-ink hover:bg-royal-sky hover:text-royal transition-colors">FAQ</a>
+        <a href="#contact" class="drawer-link block px-3 py-2.5 rounded-md text-ink hover:bg-royal-sky hover:text-royal transition-colors">Contact &amp; Directions</a>
+      </nav>
+    </div>
+
+    <div class="p-6 border-t border-hairline bg-royal-mist space-y-3">
+      <div class="text-[11px] font-bold uppercase tracking-[0.14em] text-medred">24/7 Emergency Helpline</div>
+      <a href="tel:+917219737200" class="block font-display text-2xl font-bold text-royal-dark hover:underline">072197 37200</a>
+      <button type="button" data-open-modal class="drawer-link w-full py-2.5 px-4 text-sm font-semibold bg-royal text-white rounded-lg hover:bg-royal-dark transition-colors">
+        Book Appointment
+      </button>
+    </div>
+  </aside>
+
+  <!-- =========================================================
+       2B. FULL-WIDTH LIVE SEARCH OVERLAY
+       ========================================================= -->
+  <div id="searchOverlay" class="search-overlay fixed top-0 left-0 right-0 z-50 bg-white border-b border-hairline shadow-xl">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <div class="flex items-center justify-between gap-4 mb-4">
+        <div class="text-xs font-bold uppercase tracking-[0.16em] text-royal">Search Optilife Hospital Moshi</div>
+        <button id="closeSearchBtn" type="button" aria-label="Close search" class="p-1.5 text-slatebody hover:text-ink rounded-md">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="relative mb-5">
+        <svg class="w-5 h-5 text-slatebody absolute left-4 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+        </svg>
+        <input id="liveSearchInput" type="text" placeholder="Type to search departments, Dr. Gokul Sadgir, ICU, Lab, Maternity..."
+          class="w-full pl-12 pr-4 py-3.5 text-sm bg-royal-mist border border-hairline rounded-full focus:outline-none focus:border-royal" />
+      </div>
+
+      <div id="searchResults" class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <div id="page-home">
+    <!-- =========================================================
+         3. FULL-BLEED ROYAL-BLUE HERO BANNER + DR. GOKUL SADGIR CARD
+         ========================================================= -->
+    <section class="relative bg-gradient-to-br from-royal-deep via-royal to-royal-dark text-white overflow-hidden">
+      <div class="absolute inset-0 hero-grid pointer-events-none"></div>
+      <!-- Subtle Architectural Radial Accent -->
+      <div class="absolute -top-32 -right-32 w-[480px] h-[480px] rounded-full bg-sky-400/10 blur-3xl pointer-events-none"></div>
+      <div class="absolute bottom-0 left-0 w-[340px] h-[240px] rounded-full bg-medred/15 blur-3xl pointer-events-none"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-20 sm:pt-14 sm:pb-28 lg:pt-20 lg:pb-32 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-7">
+          <div class="flex flex-wrap items-center gap-2 sm:gap-2.5 mb-5 sm:mb-6">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/10 border border-white/20 text-[11px] sm:text-xs font-semibold backdrop-blur-sm">
+              <span class="text-amber-300">4.9 ★</span>
+              <span>Rated · 55+ Reviews</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-medred/90 border border-red-400/40 text-[11px] sm:text-xs font-semibold">
+              <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
+              Open 24 Hours
+            </span>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl lg:text-[60px] font-extrabold leading-[1.1] tracking-tight mb-4 sm:mb-5">
+            Compassionate Care.<br />
+            <span class="text-sky-200">Trusted Medicine</span> in Moshi.
+          </h1>
+
+          <p class="text-base sm:text-lg text-white/85 leading-relaxed mb-8 max-w-xl">
+            Delivering 24/7 emergency response, critical care, laparoscopic surgery, and family-first healthcare at Tupe Vasti, Pimpri-Chinchwad—led by <strong class="text-white">Dr. Gokul Sadgir</strong>.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+            <button type="button" data-open-modal
+              class="px-6 py-3.5 rounded-lg bg-white text-royal-dark text-sm font-bold hover:bg-royal-sky transition-colors shadow-lg">
+              Book Appointment
+            </button>
+            <a href="tel:+917219737200"
+              class="px-6 py-3.5 rounded-lg bg-medred text-white text-sm font-bold hover:bg-medred-dark transition-colors shadow-lg inline-flex items-center justify-center gap-2">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+              </svg>
+              Call Emergency: 072197 37200
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Dr. Gokul Sadgir Spotlight Card with Patient Consultation Photo -->
+        <div class="lg:col-span-5">
+          <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-4 sm:p-5 shadow-2xl">
+            <div class="bg-white rounded-xl overflow-hidden text-ink">
+              <div class="relative h-48 sm:h-52 w-full bg-royal-sky overflow-hidden">
+                <img
+                  src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798574029/Patient_Consultation.png"
+                  alt="Patient Consultation at Optilife Hospital Moshi"
+                  class="w-full h-full object-cover object-center"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-royal-deep/65 via-transparent to-transparent"></div>
+                <span class="absolute top-3 left-3 inline-block px-2.5 py-1 rounded-full bg-medred text-white text-[10px] font-bold uppercase tracking-wider shadow">Lead Doctor</span>
+                <div class="absolute bottom-3 left-4 right-4 text-white">
+                  <h2 class="font-display text-xl font-bold leading-tight">Dr. Gokul Sadgir</h2>
+                  <p class="text-xs text-sky-100">General Medicine &amp; Laparoscopic Surgery</p>
+                </div>
+              </div>
+
+              <div class="p-5 sm:p-6 space-y-4">
+                <p class="text-sm text-slatebody leading-relaxed">
+                  Known across Moshi for clear diagnosis, ethical guidance, and attentive patient care across acute, chronic, and surgical needs.
+                </p>
+
+                <div class="grid grid-cols-3 gap-2.5 text-center">
+                  <div class="p-2.5 rounded-lg bg-royal-mist border border-hairline">
+                    <div class="font-display text-base font-extrabold text-royal-dark">4.9 ★</div>
+                    <div class="text-[10px] text-slatebody">Google</div>
+                  </div>
+                  <div class="p-2.5 rounded-lg bg-royal-mist border border-hairline">
+                    <div class="font-display text-base font-extrabold text-royal-dark">55+</div>
+                    <div class="text-[10px] text-slatebody">Reviews</div>
+                  </div>
+                  <div class="p-2.5 rounded-lg bg-medred-soft border border-medred-border">
+                    <div class="font-display text-base font-extrabold text-medred">24/7</div>
+                    <div class="text-[10px] text-medred/90">ICU Ready</div>
+                  </div>
+                </div>
+
+                <button type="button" data-open-modal data-doctor="Dr. Gokul Sadgir" data-specialty="General & Laparoscopic Surgery"
+                  class="w-full py-2.5 rounded-lg bg-royal text-white text-xs font-bold hover:bg-royal-dark transition-colors">
+                  Consult Dr. Gokul Sadgir
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. FLOATING 6-TILE QUICK-ACTION STRIP
+         ========================================================= -->
+    <section class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 sm:-mt-12 lg:-mt-14">
+      <div class="bg-white hairline rounded-xl shadow-[0_14px_36px_rgba(15,76,129,0.12)] overflow-hidden grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 divide-y sm:divide-y-0 sm:divide-x divide-hairline">
+        <a href="tel:+917219737200" class="group p-4 sm:p-5 hover:bg-medred transition-colors flex flex-col items-start gap-2 sm:gap-2.5">
+          <div class="w-9 h-9 rounded-lg bg-medred-soft group-hover:bg-white/20 flex items-center justify-center transition-colors">
+            <svg class="w-5 h-5 text-medred group-hover:text-white transition-colors" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m6-6H6" />
+            </svg>
+          </div>
+          <span class="text-xs font-bold text-ink group-hover:text-white transition-colors">24/7 Emergency</span>
+        </a>
+
+        <a href="#finder" class="group p-5 hover:bg-royal transition-colors flex flex-col items-start gap-2.5">
+          <div class="w-9 h-9 rounded-lg bg-royal-sky group-hover:bg-white/20 flex items-center justify-center transition-colors">
+            <svg class="w-5 h-5 text-royal group-hover:text-white transition-colors" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.5 20.118a7.5 7.5 0 0115 0" />
+            </svg>
+          </div>
+          <span class="text-xs font-bold text-ink group-hover:text-white transition-colors">Find a Doctor</span>
+        </a>
+
+        <button type="button" data-open-modal class="group p-5 text-left hover:bg-royal transition-colors flex flex-col items-start gap-2.5">
+          <div class="w-9 h-9 rounded-lg bg-royal-sky group-hover:bg-white/20 flex items-center justify-center transition-colors">
+            <svg class="w-5 h-5 text-royal group-hover:text-white transition-colors" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <rect x="3" y="4" width="18" height="18" rx="2" />
+              <path d="M16 2v4M8 2v4M3 10h18" />
+            </svg>
+          </div>
+          <span class="text-xs font-bold text-ink group-hover:text-white transition-colors">Book Appointment</span>
+        </button>
+
+        <a href="#services" class="group p-5 hover:bg-royal transition-colors flex flex-col items-start gap-2.5">
+          <div class="w-9 h-9 rounded-lg bg-royal-sky group-hover:bg-white/20 flex items-center justify-center transition-colors">
+            <svg class="w-5 h-5 text-royal group-hover:text-white transition-colors" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 12h4l2.5-6 4 12 2.5-6H21" />
+            </svg>
+          </div>
+          <span class="text-xs font-bold text-ink group-hover:text-white transition-colors">Our Specialties</span>
+        </a>
+
+        <a href="#services" data-quick-filter="diagnostics" class="group p-5 hover:bg-royal transition-colors flex flex-col items-start gap-2.5">
+          <div class="w-9 h-9 rounded-lg bg-royal-sky group-hover:bg-white/20 flex items-center justify-center transition-colors">
+            <svg class="w-5 h-5 text-royal group-hover:text-white transition-colors" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5h14l-4.091-4.091a2.25 2.25 0 01-.659-1.591V3.104" />
+            </svg>
+          </div>
+          <span class="text-xs font-bold text-ink group-hover:text-white transition-colors">Diagnostics &amp; Lab</span>
+        </a>
+
+        <a href="#contact" class="group p-5 hover:bg-royal transition-colors flex flex-col items-start gap-2.5">
+          <div class="w-9 h-9 rounded-lg bg-royal-sky group-hover:bg-white/20 flex items-center justify-center transition-colors">
+            <svg class="w-5 h-5 text-royal group-hover:text-white transition-colors" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.373-6-10a6 6 0 1112 0c0 4.627-6 10-6 10z" />
+              <circle cx="12" cy="11" r="2" />
+            </svg>
+          </div>
+          <span class="text-xs font-bold text-ink group-hover:text-white transition-colors">Directions</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4B. OUR TEAM SECTION (3RD SECTION)
+         ========================================================= -->
+    <section id="team" class="bg-white border-b border-hairline py-16 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div class="max-w-2xl">
+            <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-medred mb-2">
+              <span class="w-5 h-[2px] bg-medred"></span>
+              Our Team
+            </div>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-royal-dark">Meet Our Doctors</h2>
+            <p class="text-sm sm:text-base text-slatebody mt-2">Experienced physicians, surgeons, and specialists dedicated to compassionate, evidence-based care in Moshi.</p>
+          </div>
+          <button type="button" data-page-link="doctors"
+            class="self-start sm:self-auto px-5 py-2.5 rounded-lg border border-royal/30 text-royal text-xs font-bold hover:bg-royal-sky transition-colors whitespace-nowrap">
+            View All Doctors →
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Doctor 1 -->
+          <div class="bg-royal-mist hairline rounded-xl overflow-hidden flex flex-col justify-between hover:border-royal transition-all shadow-sm">
+            <div>
+              <div class="h-48 w-full overflow-hidden bg-royal-sky relative">
+                <img
+                  src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798574029/Patient_Consultation.png"
+                  alt="Dr. Gokul Sadgir"
+                  class="w-full h-full object-cover object-center"
+                />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-medred text-white text-[10px] font-bold uppercase shadow">12+ Yrs Exp</span>
+              </div>
+              <div class="p-5">
+                <h3 class="font-display text-lg font-bold text-royal-dark">Dr. Gokul Sadgir</h3>
+                <p class="text-xs font-semibold text-royal mb-2">General Medicine &amp; Laparoscopic Surgery</p>
+                <p class="text-xs text-slatebody leading-relaxed">Specializes in accurate clinical diagnosis, minimally invasive laparoscopic procedures, and chronic disease management.</p>
+              </div>
+            </div>
+            <div class="px-5 py-3.5 border-t border-hairline bg-white">
+              <button type="button" data-open-modal data-doctor="Dr. Gokul Sadgir" data-specialty="General & Laparoscopic Surgery"
+                class="text-xs font-bold text-royal hover:underline">Book Consultation →</button>
+            </div>
+          </div>
+
+          <!-- Doctor 2 -->
+          <div class="bg-royal-mist hairline rounded-xl overflow-hidden flex flex-col justify-between hover:border-royal transition-all shadow-sm">
+            <div>
+              <div class="h-48 w-full overflow-hidden bg-royal-sky relative">
+                <img
+                  src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798574029/Patient_Ward.png"
+                  alt="Dr. Rajesh Kulkarni"
+                  class="w-full h-full object-cover object-center"
+                />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-royal text-white text-[10px] font-bold uppercase shadow">10+ Yrs Exp</span>
+              </div>
+              <div class="p-5">
+                <h3 class="font-display text-lg font-bold text-royal-dark">Dr. Rajesh Kulkarni</h3>
+                <p class="text-xs font-semibold text-royal mb-2">Critical Care &amp; ICU Intensivist</p>
+                <p class="text-xs text-slatebody leading-relaxed">Expert in 24/7 emergency stabilization, ventilator management, sepsis care, and continuous ICU patient monitoring.</p>
+              </div>
+            </div>
+            <div class="px-5 py-3.5 border-t border-hairline bg-white">
+              <button type="button" data-open-modal data-doctor="ICU Intensivist" data-specialty="ICU & Critical Care"
+                class="text-xs font-bold text-royal hover:underline">Enquire Now →</button>
+            </div>
+          </div>
+
+          <!-- Doctor 3 -->
+          <div class="bg-royal-mist hairline rounded-xl overflow-hidden flex flex-col justify-between hover:border-royal transition-all shadow-sm">
+            <div>
+              <div class="h-48 w-full overflow-hidden bg-royal-sky relative">
+                <img
+                  src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798574029/Maternity_Ward.png"
+                  alt="Dr. Snehal Deshmukh"
+                  class="w-full h-full object-cover object-center"
+                />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-royal text-white text-[10px] font-bold uppercase shadow">9+ Yrs Exp</span>
+              </div>
+              <div class="p-5">
+                <h3 class="font-display text-lg font-bold text-royal-dark">Dr. Snehal Deshmukh</h3>
+                <p class="text-xs font-semibold text-royal mb-2">Obstetrics &amp; Gynecology</p>
+                <p class="text-xs text-slatebody leading-relaxed">Dedicated to safe antenatal care, high-risk pregnancy guidance, normal &amp; C-section deliveries, and women's wellness.</p>
+              </div>
+            </div>
+            <div class="px-5 py-3.5 border-t border-hairline bg-white">
+              <button type="button" data-open-modal data-doctor="Gynecology & Obstetrics Consultant" data-specialty="Maternity & Pediatrics"
+                class="text-xs font-bold text-royal hover:underline">Schedule Visit →</button>
+            </div>
+          </div>
+
+          <!-- Doctor 4 -->
+          <div class="bg-royal-mist hairline rounded-xl overflow-hidden flex flex-col justify-between hover:border-royal transition-all shadow-sm">
+            <div>
+              <div class="h-48 w-full overflow-hidden bg-royal-sky relative">
+                <img
+                  src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798574029/Surgical_Ward.png"
+                  alt="Dr. Amit Patil"
+                  class="w-full h-full object-cover object-center"
+                />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-royal text-white text-[10px] font-bold uppercase shadow">8+ Yrs Exp</span>
+              </div>
+              <div class="p-5">
+                <h3 class="font-display text-lg font-bold text-royal-dark">Dr. Amit Patil</h3>
+                <p class="text-xs font-semibold text-royal mb-2">Orthopedics &amp; Joint Care</p>
+                <p class="text-xs text-slatebody leading-relaxed">Focused on trauma and fracture management, arthritis relief, sports injuries, and post-operative mobility rehabilitation.</p>
+              </div>
+            </div>
+            <div class="px-5 py-3.5 border-t border-hairline bg-white">
+              <button type="button" data-open-modal data-doctor="Orthopedic Specialist" data-specialty="Orthopedics & Joint Care"
+                class="text-xs font-bold text-royal hover:underline">Consult Specialist →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. SPLIT ABOUT SECTION
+         ========================================================= -->
+    <section id="about" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-6 space-y-5">
+          <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-medred">
+            <span class="w-5 h-[2px] bg-medred"></span>
+            About Optilife Hospital Moshi
+          </div>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-royal-dark leading-tight">
+            Patient-first multispecialty care in Tupe Vasti, Pimpri-Chinchwad.
+          </h2>
+          <p class="text-sm sm:text-base text-slatebody leading-relaxed">
+            Conveniently situated near Jijau Hospital on Dehu Moshi Road, Optilife Hospital Moshi combines experienced clinicians, attentive nursing support, and 24-hour emergency readiness in a calm, spotless clinical setting.
+          </p>
+          <p class="text-sm sm:text-base text-slatebody leading-relaxed">
+            From urgent trauma stabilization and ICU monitoring to laparoscopic surgery, maternity care, and routine diagnostics, families across Moshi and Alandi rely on us for transparent treatment and compassionate follow-up.
+          </p>
+
+          <div class="grid grid-cols-2 gap-4 pt-2">
+            <div class="p-4 rounded-xl bg-royal-mist hairline">
+              <div class="font-display text-2xl font-extrabold text-royal-dark">4.9 ★</div>
+              <div class="text-xs font-medium text-slatebody">Google Rating (55+ Reviews)</div>
+            </div>
+            <div class="p-4 rounded-xl bg-medred-soft border border-medred-border">
+              <div class="font-display text-2xl font-extrabold text-medred">24/7</div>
+              <div class="text-xs font-medium text-slatebody">Emergency &amp; Trauma Care</div>
+            </div>
+            <div class="p-4 rounded-xl bg-white hairline">
+              <div class="font-display text-lg font-extrabold text-royal-dark">Multi-Specialty</div>
+              <div class="text-xs font-medium text-slatebody">Medicine, Surgery, Ortho &amp; OBG</div>
+            </div>
+            <div class="p-4 rounded-xl bg-white hairline">
+              <div class="font-display text-lg font-extrabold text-royal-dark">Cashless TPA</div>
+              <div class="text-xs font-medium text-slatebody">Insurance &amp; Claim Desk Support</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hospital Profile Card with Real Hospital Photo -->
+        <div class="lg:col-span-6">
+          <div class="rounded-2xl bg-royal-mist hairline p-6 sm:p-8 dot-pattern">
+            <div class="bg-white hairline rounded-xl p-6 shadow-sm">
+              <div class="flex items-center justify-between border-b border-hairline pb-4 mb-5">
+                <div>
+                  <div class="text-[11px] font-bold uppercase tracking-wider text-royal">Verified Profile</div>
+                  <div class="font-display text-lg font-bold text-ink">Optilife Hospital Moshi</div>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-medred-soft text-medred text-[11px] font-bold">MRHX+PCJ</span>
+              </div>
+
+              <div class="rounded-lg overflow-hidden border border-hairline mb-5 bg-royal-sky/40 aspect-[16/10]">
+                <img
+                  src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798573349/Gemini_Generated_Image_4e7fd597f3dbb0fd.png"
+                  alt="Optilife Hospital Moshi Facility"
+                  class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-3 text-xs text-slatebody">
+                <span>Near Jijau Hospital, Dehu Moshi Rd, Alandi 412105</span>
+                <a href="tel:+917219737200" class="font-bold text-royal hover:underline">072197 37200 →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. PILL-DROPDOWN DOCTOR & SPECIALTY FINDER
+         ========================================================= -->
+    <section id="finder" class="bg-gradient-to-br from-sky-100/80 via-white to-blue-100/70 border-y border-hairline py-14 sm:py-16 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-9">
+          <div class="text-xs font-bold uppercase tracking-[0.16em] text-royal mb-2">Find a Specialist</div>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold text-royal-dark mb-3">Doctor &amp; Specialty Finder</h2>
+          <p class="text-sm sm:text-base text-slatebody">Select a department or consultant to filter our specialties or jump straight into booking.</p>
+        </div>
+
+        <form id="finderForm" class="max-w-4xl mx-auto bg-white/95 backdrop-blur-sm hairline rounded-2xl md:rounded-full p-3.5 md:p-2 shadow-md flex flex-col md:flex-row items-stretch md:items-center gap-2.5">
+          <div class="flex-1">
+            <label for="fSpecialty" class="sr-only">Department</label>
+            <select id="fSpecialty" class="w-full px-4 py-3 text-sm font-medium bg-royal-mist border border-hairline rounded-xl md:rounded-full focus:outline-none focus:border-royal">
+              <option value="all">All Specialties</option>
+              <option value="critical">Emergency &amp; ICU</option>
+              <option value="surgery">General &amp; Laparoscopic Surgery</option>
+              <option value="maternity">Maternity &amp; Pediatrics</option>
+              <option value="diagnostics">Diagnostics &amp; Lab</option>
+            </select>
+          </div>
+
+          <div class="flex-1">
+            <label for="fDoctor" class="sr-only">Doctor</label>
+            <select id="fDoctor" class="w-full px-4 py-3 text-sm font-medium bg-royal-mist border border-hairline rounded-xl md:rounded-full focus:outline-none focus:border-royal">
+              <option value="Dr. Gokul Sadgir">Dr. Gokul Sadgir (Lead Physician)</option>
+              <option value="Emergency Duty Physician">Emergency Duty Physician (24/7)</option>
+              <option value="ICU Intensivist">ICU Intensivist</option>
+              <option value="Orthopedic Specialist">Orthopedic Specialist</option>
+              <option value="Gynecology & Obstetrics Consultant">Gynecology &amp; Obstetrics Consultant</option>
+            </select>
+          </div>
+
+          <div class="grid grid-cols-2 md:flex gap-2.5 shrink-0">
+            <button type="submit"
+              class="px-5 md:px-7 py-3 rounded-xl md:rounded-full bg-royal text-white text-sm font-bold hover:bg-royal-dark transition-colors">
+              Find
+            </button>
+            <button id="finderBookBtn" type="button"
+              class="px-5 md:px-6 py-3 rounded-xl md:rounded-full bg-medred text-white text-sm font-bold hover:bg-medred-dark transition-colors">
+              Book Now
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. FILTERABLE SPECIALTIES & FACILITIES GRID
+         ========================================================= -->
+    <section id="services" class="bg-white py-20 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div class="max-w-2xl">
+            <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-medred mb-2">
+              <span class="w-5 h-[2px] bg-medred"></span>
+              Specialties &amp; Facilities
+            </div>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-royal-dark">Comprehensive clinical care under one roof</h2>
+          </div>
+
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-filter="all" class="service-filter px-4 py-2 rounded-full text-xs font-bold bg-royal text-white transition-colors">All</button>
+            <button type="button" data-filter="critical" class="service-filter px-4 py-2 rounded-full text-xs font-semibold bg-royal-mist text-royal-dark hairline hover:border-royal transition-colors">Emergency &amp; ICU</button>
+            <button type="button" data-filter="surgery" class="service-filter px-4 py-2 rounded-full text-xs font-semibold bg-royal-mist text-royal-dark hairline hover:border-royal transition-colors">Surgery &amp; Medicine</button>
+            <button type="button" data-filter="maternity" class="service-filter px-4 py-2 rounded-full text-xs font-semibold bg-royal-mist text-royal-dark hairline hover:border-royal transition-colors">Maternity &amp; Pediatrics</button>
+            <button type="button" data-filter="diagnostics" class="service-filter px-4 py-2 rounded-full text-xs font-semibold bg-royal-mist text-royal-dark hairline hover:border-royal transition-colors">Diagnostics</button>
+          </div>
+        </div>
+
+        <div id="servicesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- 1. Emergency & Trauma Bay -->
+          <article data-category="critical" class="service-card bg-white hairline rounded-xl overflow-hidden hover:border-medred transition-all flex flex-col justify-between">
+            <div>
+              <div class="h-44 w-full overflow-hidden bg-medred-soft relative">
+                <img
+                  src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798573349/Gemini_Generated_Image_4e7fd597f3dbb0fd.png"
+                  alt="24/7 Emergency & Trauma Bay"
+                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-medred text-white text-[10px] font-bold uppercase shadow">24/7 Ready</span>
+              </div>
+              <div class="p-6 pb-2">
+                <h3 class="font-display text-lg font-bold text-royal-dark mb-2">24/7 Emergency &amp; Trauma Bay</h3>
+                <p class="text-sm text-slatebody leading-relaxed">Immediate triage, oxygen support, acute stabilization, and rapid specialist response for urgent medical and trauma emergencies.</p>
+              </div>
+            </div>
+            <div class="px-6 py-4 mt-2 border-t border-hairline text-xs font-semibold">
+              <a href="tel:+917219737200" class="text-medred hover:underline">Call 072197 37200 →</a>
+            </div>
+          </article>
+
+          <!-- 2. ICU & Critical Care -->
+          <article data-category="critical" class="service-card bg-white hairline rounded-xl overflow-hidden hover:border-royal transition-all flex flex-col justify-between">
+            <div>
+              <div class="h-44 w-full overflow-hidden bg-royal-sky relative">
+                <img
+                  src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798574029/Patient_Ward.png"
+                  alt="ICU & Critical Care Patient Ward"
+                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-royal text-white text-[10px] font-bold uppercase shadow">Monitored</span>
+              </div>
+              <div class="p-6 pb-2">
+                <h3 class="font-display text-lg font-bold text-royal-dark mb-2">ICU &amp; Critical Care</h3>
+                <p class="text-sm text-slatebody leading-relaxed">Continuous bedside multiparameter monitoring, ventilator-ready beds, and attentive round-the-clock critical care nursing.</p>
+              </div>
+            </div>
+            <div class="px-6 py-4 mt-2 border-t border-hairline text-xs font-semibold text-royal">
+              <button type="button" data-open-modal data-specialty="ICU & Critical Care" data-doctor="ICU Intensivist" class="hover:underline">Enquire About ICU →</button>
+            </div>
+          </article>
+
+          <!-- 3. General & Laparoscopic Surgery -->
+          <article data-category="surgery" class="service-card bg-white hairline rounded-xl overflow-hidden hover:border-royal transition-all flex flex-col justify-between">
+            <div>
+              <div class="h-44 w-full overflow-hidden bg-royal-sky relative">
+                <img
+                  src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798574029/Surgical_Ward.png"
+                  alt="General & Laparoscopic Surgery Ward"
+                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-royal text-white text-[10px] font-bold uppercase shadow">Dr. Gokul Sadgir</span>
+              </div>
+              <div class="p-6 pb-2">
+                <h3 class="font-display text-lg font-bold text-royal-dark mb-2">General &amp; Laparoscopic Surgery</h3>
+                <p class="text-sm text-slatebody leading-relaxed">Minimally invasive surgical procedures, internal medicine consultations, and structured post-operative recovery guidance.</p>
+              </div>
+            </div>
+            <div class="px-6 py-4 mt-2 border-t border-hairline text-xs font-semibold text-royal">
+              <button type="button" data-open-modal data-specialty="General & Laparoscopic Surgery" data-doctor="Dr. Gokul Sadgir" class="hover:underline">Book Consultation →</button>
+            </div>
+          </article>
+
+          <!-- 4. Orthopedics & Joint Care -->
+          <article data-category="surgery" class="service-card bg-white hairline rounded-xl overflow-hidden hover:border-royal transition-all flex flex-col justify-between">
+            <div>
+              <div class="h-44 w-full overflow-hidden bg-royal-sky relative">
+                <img
+                  src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798574029/Patient_Ward.png"
+                  alt="Orthopedics & Joint Care Ward"
+                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-royal text-white text-[10px] font-bold uppercase shadow">Trauma &amp; Joint</span>
+              </div>
+              <div class="p-6 pb-2">
+                <h3 class="font-display text-lg font-bold text-royal-dark mb-2">Orthopedics &amp; Joint Care</h3>
+                <p class="text-sm text-slatebody leading-relaxed">Evaluation and treatment for fractures, sports injuries, arthritis, back pain, and mobility rehabilitation.</p>
+              </div>
+            </div>
+            <div class="px-6 py-4 mt-2 border-t border-hairline text-xs font-semibold text-royal">
+              <button type="button" data-open-modal data-specialty="Orthopedics & Joint Care" data-doctor="Orthopedic Specialist" class="hover:underline">Schedule Ortho Visit →</button>
+            </div>
+          </article>
+
+          <!-- 5. Maternity & Private Recovery Suites -->
+          <article data-category="maternity" class="service-card bg-white hairline rounded-xl overflow-hidden hover:border-royal transition-all flex flex-col justify-between">
+            <div>
+              <div class="h-44 w-full overflow-hidden bg-royal-sky relative">
+                <img
+                  src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798574029/Maternity_Ward.png"
+                  alt="Maternity & Private Recovery Suites"
+                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-royal text-white text-[10px] font-bold uppercase shadow">Private Suites</span>
+              </div>
+              <div class="p-6 pb-2">
+                <h3 class="font-display text-lg font-bold text-royal-dark mb-2">Maternity &amp; Private Recovery Suites</h3>
+                <p class="text-sm text-slatebody leading-relaxed">Clean, quiet, family-friendly inpatient rooms, maternal care, and peaceful recovery environments with attentive nursing.</p>
+              </div>
+            </div>
+            <div class="px-6 py-4 mt-2 border-t border-hairline text-xs font-semibold text-royal">
+              <button type="button" data-open-modal data-specialty="Maternity & Pediatrics" data-doctor="Gynecology & Obstetrics Consultant" class="hover:underline">Book Maternity Consult →</button>
+            </div>
+          </article>
+
+          <!-- 6. Diagnostic Imaging & Pathology Lab -->
+          <article data-category="diagnostics" class="service-card bg-white hairline rounded-xl overflow-hidden hover:border-royal transition-all flex flex-col justify-between">
+            <div>
+              <div class="h-44 w-full overflow-hidden bg-royal-sky relative">
+                <img
+                  src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798574029/Patient_Consultation.png"
+                  alt="Diagnostic Imaging & Pathology Lab Consultation"
+                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-royal text-white text-[10px] font-bold uppercase shadow">In-House Lab</span>
+              </div>
+              <div class="p-6 pb-2">
+                <h3 class="font-display text-lg font-bold text-royal-dark mb-2">Diagnostic Imaging &amp; Pathology Lab</h3>
+                <p class="text-sm text-slatebody leading-relaxed">Accurate blood pathology, preventive health screening panels, and diagnostic reporting integrated with your doctor's visit.</p>
+              </div>
+            </div>
+            <div class="px-6 py-4 mt-2 border-t border-hairline text-xs font-semibold text-royal">
+              <button type="button" data-open-modal data-specialty="Diagnostics & Lab" data-doctor="Dr. Gokul Sadgir" class="hover:underline">Book Lab Test →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. VERIFIED 4.9★ GOOGLE REVIEWS & PATIENT STORIES
+         ========================================================= -->
+    <section id="reviews" class="bg-royal-mist border-y border-hairline py-20 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-4 bg-white hairline rounded-xl p-8 shadow-sm">
+            <div class="text-xs font-bold uppercase tracking-[0.16em] text-royal mb-2">Verified Ratings</div>
+            <div class="flex items-baseline gap-3 mb-2">
+              <span class="font-display text-6xl font-extrabold text-royal-dark">4.9</span>
+              <span class="text-amber-500 text-lg tracking-wider">★★★★★</span>
+            </div>
+            <p class="text-xs text-slatebody mb-6">Based on 55 Google Reviews &amp; 45 Justdial Ratings for Optilife Hospital Moshi.</p>
+
+            <div class="space-y-2.5 text-xs">
+              <div class="flex items-center gap-3">
+                <span class="w-4 font-semibold text-ink">5★</span>
+                <div class="flex-1 h-2 bg-royal-mist rounded-full overflow-hidden border border-hairline">
+                  <div class="h-full bg-royal rounded-full" style="width: 92%"></div>
+                </div>
+                <span class="w-8 text-right text-slatebody">92%</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="w-4 font-semibold text-ink">4★</span>
+                <div class="flex-1 h-2 bg-royal-mist rounded-full overflow-hidden border border-hairline">
+                  <div class="h-full bg-royal-light rounded-full" style="width: 8%"></div>
+                </div>
+                <span class="w-8 text-right text-slatebody">8%</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="w-4 font-semibold text-ink">3★</span>
+                <div class="flex-1 h-2 bg-royal-mist rounded-full overflow-hidden border border-hairline">
+                  <div class="h-full bg-hairline rounded-full" style="width: 0%"></div>
+                </div>
+                <span class="w-8 text-right text-slatebody">0%</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="w-4 font-semibold text-ink">2★</span>
+                <div class="flex-1 h-2 bg-royal-mist rounded-full overflow-hidden border border-hairline">
+                  <div class="h-full bg-hairline rounded-full" style="width: 0%"></div>
+                </div>
+                <span class="w-8 text-right text-slatebody">0%</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="w-4 font-semibold text-ink">1★</span>
+                <div class="flex-1 h-2 bg-royal-mist rounded-full overflow-hidden border border-hairline">
+                  <div class="h-full bg-hairline rounded-full" style="width: 0%"></div>
+                </div>
+                <span class="w-8 text-right text-slatebody">0%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <blockquote class="bg-white hairline rounded-xl p-7 flex flex-col justify-between shadow-sm">
+              <div>
+                <div class="text-amber-500 text-sm mb-3">★★★★★</div>
+                <p class="font-serif italic text-xl text-royal-dark leading-relaxed mb-6">
+                  “Excellent treatment, supportive staff and very good care throughout recovery.”
+                </p>
+              </div>
+              <footer class="pt-4 border-t border-hairline text-xs text-slatebody">
+                <strong class="text-ink font-semibold block">Verified Google Review</strong>
+                Optilife Hospital Moshi · 5.0 ★
+              </footer>
+            </blockquote>
+
+            <blockquote class="bg-white hairline rounded-xl p-7 flex flex-col justify-between shadow-sm">
+              <div>
+                <div class="text-amber-500 text-sm mb-3">★★★★★</div>
+                <p class="font-serif italic text-xl text-royal-dark leading-relaxed mb-6">
+                  “Dr. Gokul Sadgir explains every step clearly and gives reassuring guidance. Grateful to have 24-hour emergency care right here in Moshi.”
+                </p>
+              </div>
+              <footer class="pt-4 border-t border-hairline text-xs text-slatebody">
+                <strong class="text-ink font-semibold block">Local Family · Moshi</strong>
+                Verified Patient · 5.0 ★
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. SPLIT HEALTH UPDATES & UPCOMING EVENTS TABS
+         ========================================================= -->
+    <section id="updates" class="bg-white py-20 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-10">
+          <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-royal mb-2">
+            <span class="w-5 h-[2px] bg-royal"></span>
+            Community &amp; Education
+          </div>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-royal-dark">Health Camps &amp; Hospital Updates</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-7 relative rounded-xl overflow-hidden bg-royal-dark text-white p-8 shadow-sm min-h-[240px] flex flex-col justify-end">
+            <img
+              src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798573349/Gemini_Generated_Image_4e7fd597f3dbb0fd.png"
+              alt="Preventive Health Checkups at Optilife Hospital Moshi"
+              class="absolute inset-0 w-full h-full object-cover opacity-25 pointer-events-none"
+            />
+            <div class="absolute inset-0 bg-gradient-to-tr from-royal-deep/95 via-royal-dark/80 to-royal/60 pointer-events-none"></div>
+            <div class="relative z-10">
+              <span class="inline-block px-2.5 py-1 rounded bg-white/15 text-[11px] font-bold uppercase tracking-wider mb-3">Preventive Health</span>
+              <h3 class="font-display text-2xl font-bold mb-3">Why Annual Blood Pressure &amp; Diabetes Screenings Matter</h3>
+              <p class="text-sm text-sky-100 leading-relaxed mb-6">
+                Routine check-ups detect silent cardiovascular and metabolic risks early, helping families in Moshi and Alandi stay proactive about long-term health.
+              </p>
+              <button type="button" data-open-modal data-specialty="Diagnostics & Lab" data-doctor="Dr. Gokul Sadgir"
+                class="px-5 py-2.5 rounded-lg bg-white text-royal-dark text-xs font-bold hover:bg-royal-sky transition-colors">
+                Book a Health Checkup
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-royal-sky/70 hairline rounded-xl p-6">
+            <div class="flex items-center gap-2 mb-5">
+              <button type="button" data-tab="camps" class="tab-btn px-4 py-2 text-xs font-bold rounded-full bg-royal text-white transition-colors">
+                Health Camps
+              </button>
+              <button type="button" data-tab="updates" class="tab-btn px-4 py-2 text-xs font-semibold rounded-full bg-white text-royal-dark hairline hover:border-royal transition-colors">
+                Hospital Updates
+              </button>
+            </div>
+
+            <div id="tab-camps" class="space-y-3">
+              <div class="bg-white hairline rounded-lg p-4 flex items-center gap-4">
+                <div class="text-center px-3 py-1.5 bg-royal-sky rounded-lg shrink-0">
+                  <div class="font-display text-xl font-extrabold text-royal-dark leading-none">12</div>
+                  <div class="text-[10px] font-bold uppercase text-royal">Jan</div>
+                </div>
+                <div>
+                  <div class="text-sm font-bold text-ink">Free BP &amp; Blood Sugar Check</div>
+                  <div class="text-xs text-slatebody">9:00 AM – 1:00 PM · Tupe Vasti, Moshi</div>
+                </div>
+              </div>
+              <div class="bg-white hairline rounded-lg p-4 flex items-center gap-4">
+                <div class="text-center px-3 py-1.5 bg-royal-sky rounded-lg shrink-0">
+                  <div class="font-display text-xl font-extrabold text-royal-dark leading-none">26</div>
+                  <div class="text-[10px] font-bold uppercase text-royal">Jan</div>
+                </div>
+                <div>
+                  <div class="text-sm font-bold text-ink">Senior Citizen Wellness Camp</div>
+                  <div class="text-xs text-slatebody">10:00 AM – 2:00 PM · Optilife OPD</div>
+                </div>
+              </div>
+            </div>
+
+            <div id="tab-updates" class="hidden space-y-3">
+              <div class="bg-white hairline rounded-lg p-4 flex items-center gap-4">
+                <div class="text-center px-3 py-1.5 bg-medred-soft rounded-lg shrink-0">
+                  <div class="font-display text-lg font-extrabold text-medred leading-none">24/7</div>
+                  <div class="text-[10px] font-bold uppercase text-medred">ER</div>
+                </div>
+                <div>
+                  <div class="text-sm font-bold text-ink">Round-the-Clock Emergency Desk</div>
+                  <div class="text-xs text-slatebody">Direct helpline 072197 37200 active day &amp; night.</div>
+                </div>
+              </div>
+              <div class="bg-white hairline rounded-lg p-4 flex items-center gap-4">
+                <div class="text-center px-3 py-1.5 bg-royal-sky rounded-lg shrink-0">
+                  <div class="font-display text-lg font-extrabold text-royal-dark leading-none">4.9</div>
+                  <div class="text-[10px] font-bold uppercase text-royal">Star</div>
+                </div>
+                <div>
+                  <div class="text-sm font-bold text-ink">55+ Google &amp; 45+ Justdial Ratings</div>
+                  <div class="text-xs text-slatebody">Recognized for supportive staff and quality care.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         10. INTERACTIVE FAQ ACCORDION
+         ========================================================= -->
+    <section id="faq" class="bg-royal-mist border-t border-hairline py-20 lg:py-24">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <div class="text-xs font-bold uppercase tracking-[0.16em] text-royal mb-2">Patient Help Desk</div>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-royal-dark">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="bg-white hairline rounded-xl divide-y divide-hairline overflow-hidden shadow-sm">
+          <div class="faq-item active px-6">
+            <button type="button" class="faq-trigger w-full py-5 flex items-center justify-between gap-4 text-left">
+              <span class="text-sm sm:text-base font-semibold text-ink">Is emergency care available 24 hours a day?</span>
+              <span class="faq-plus text-2xl font-light text-royal transition-transform leading-none">+</span>
+            </button>
+            <div class="faq-body pb-5 text-sm text-slatebody leading-relaxed">
+              Yes. Optilife Hospital Moshi is <strong class="text-ink">open 24 hours, 7 days a week</strong> for emergency admission, trauma stabilization, and ICU monitoring. Call <a href="tel:+917219737200" class="text-medred font-semibold hover:underline">072197 37200</a> immediately for urgent assistance.
+            </div>
+          </div>
+
+          <div class="faq-item px-6">
+            <button type="button" class="faq-trigger w-full py-5 flex items-center justify-between gap-4 text-left">
+              <span class="text-sm sm:text-base font-semibold text-ink">What are Dr. Gokul Sadgir's consultation timings?</span>
+              <span class="faq-plus text-2xl font-light text-royal transition-transform leading-none">+</span>
+            </button>
+            <div class="faq-body pb-5 text-sm text-slatebody leading-relaxed">
+              Dr. Gokul Sadgir is available for General Medicine and Laparoscopic Surgery consultations by prior booking. Use the “Book Appointment” button or call <a href="tel:+917219737200" class="text-royal font-semibold hover:underline">072197 37200</a> to confirm today's OPD slot.
+            </div>
+          </div>
+
+          <div class="faq-item px-6">
+            <button type="button" class="faq-trigger w-full py-5 flex items-center justify-between gap-4 text-left">
+              <span class="text-sm sm:text-base font-semibold text-ink">How do I reach Optilife Hospital Moshi near Jijau Hospital?</span>
+              <span class="faq-plus text-2xl font-light text-royal transition-transform leading-none">+</span>
+            </button>
+            <div class="faq-body pb-5 text-sm text-slatebody leading-relaxed">
+              We are situated at <strong class="text-ink">Tupe Vasti, Near Jijau Hospital, Dehu Moshi Road, Moshi, Pimpri-Chinchwad, Alandi, Maharashtra 412105</strong> (Google Plus Code: <strong class="text-royal">MRHX+PCJ</strong>).
+            </div>
+          </div>
+
+          <div class="faq-item px-6">
+            <button type="button" class="faq-trigger w-full py-5 flex items-center justify-between gap-4 text-left">
+              <span class="text-sm sm:text-base font-semibold text-ink">Do you support cashless insurance and TPA claims?</span>
+              <span class="faq-plus text-2xl font-light text-royal transition-transform leading-none">+</span>
+            </button>
+            <div class="faq-body pb-5 text-sm text-slatebody leading-relaxed">
+              Yes. Our help desk assists families with cashless insurance coordination, TPA paperwork, and itemized medical billing documentation.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <!-- =========================================================
+         DEDICATED PAGE: ABOUT OPTILIFE HOSPITAL
+         ========================================================= -->
+    <section id="page-about" class="hidden">
+      <div class="bg-gradient-to-br from-royal-deep via-royal to-royal-dark text-white py-14 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <button type="button" data-page-link="home" class="inline-flex items-center gap-2 text-xs font-semibold text-sky-200 hover:text-white mb-6">
+            ← Back to Home
+          </button>
+          <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-red-300 mb-3 block">
+            About Optilife Hospital Moshi
+          </div>
+          <h1 class="font-display text-3xl sm:text-5xl font-extrabold leading-tight max-w-3xl">
+            Trusted 24/7 Multi-Specialty Care in Pimpri-Chinchwad
+          </h1>
+          <p class="text-sm sm:text-lg text-white/85 mt-4 max-w-2xl leading-relaxed">
+            Serving families across Moshi, Tupe Vasti, Dehu Moshi Road, and Alandi with ethical medicine, modern infrastructure, and compassionate round-the-clock support.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20 space-y-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-6 space-y-4">
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-royal-dark">Our Mission &amp; Clinical Promise</h2>
+            <p class="text-sm sm:text-base text-slatebody leading-relaxed">
+              At Optilife Hospital Moshi, every patient is treated with clarity, dignity, and clinical precision. Led by <strong class="text-ink">Dr. Gokul Sadgir</strong>, our hospital brings together emergency response, ICU monitoring, laparoscopic surgery, maternity care, and in-house diagnostics under one roof.
+            </p>
+            <p class="text-sm sm:text-base text-slatebody leading-relaxed">
+              Located conveniently near Jijau Hospital on Dehu Moshi Road (Plus Code: MRHX+PCJ), we prioritize fast triage, spotless recovery rooms, and transparent communication with families at every step.
+            </p>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-2">
+              <div class="p-4 rounded-xl bg-royal-mist hairline text-center">
+                <div class="font-display text-2xl font-extrabold text-royal-dark">4.9 ★</div>
+                <div class="text-xs text-slatebody">Google Rating</div>
+              </div>
+              <div class="p-4 rounded-xl bg-medred-soft border border-medred-border text-center">
+                <div class="font-display text-2xl font-extrabold text-medred">24/7</div>
+                <div class="text-xs text-slatebody">Emergency &amp; ICU</div>
+              </div>
+              <div class="p-4 rounded-xl bg-royal-mist hairline text-center col-span-2 sm:col-span-1">
+                <div class="font-display text-2xl font-extrabold text-royal-dark">55+</div>
+                <div class="text-xs text-slatebody">Verified Reviews</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-2xl overflow-hidden hairline shadow-sm bg-royal-sky aspect-[16/10]">
+              <img
+                src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798573349/Gemini_Generated_Image_4e7fd597f3dbb0fd.png"
+                alt="Optilife Hospital Moshi Building & Facility"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-royal-dark mb-6">Inside Our Facilities</h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white hairline rounded-xl overflow-hidden">
+              <img src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798574029/Surgical_Ward.png" alt="Surgical Ward" class="w-full h-44 object-cover" />
+              <div class="p-5">
+                <h3 class="font-display font-bold text-royal-dark mb-1">Surgical &amp; OT Suites</h3>
+                <p class="text-xs text-slatebody">Equipped for general and minimally invasive laparoscopic procedures with strict hygiene protocols.</p>
+              </div>
+            </div>
+            <div class="bg-white hairline rounded-xl overflow-hidden">
+              <img src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798574029/Maternity_Ward.png" alt="Maternity Ward" class="w-full h-44 object-cover" />
+              <div class="p-5">
+                <h3 class="font-display font-bold text-royal-dark mb-1">Maternity &amp; Private Rooms</h3>
+                <p class="text-xs text-slatebody">Calm, clean, family-friendly suites designed for comfortable maternal and post-operative recovery.</p>
+              </div>
+            </div>
+            <div class="bg-white hairline rounded-xl overflow-hidden">
+              <img src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798574029/Patient_Ward.png" alt="Patient Ward" class="w-full h-44 object-cover" />
+              <div class="p-5">
+                <h3 class="font-display font-bold text-royal-dark mb-1">ICU &amp; Inpatient Wards</h3>
+                <p class="text-xs text-slatebody">Continuous bedside monitoring and attentive nursing care available 24 hours a day.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         DEDICATED PAGE: DOCTORS DIRECTORY
+         ========================================================= -->
+    <section id="page-doctors" class="hidden">
+      <div class="bg-gradient-to-br from-royal-deep via-royal to-royal-dark text-white py-14 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <button type="button" data-page-link="home" class="inline-flex items-center gap-2 text-xs font-semibold text-sky-200 hover:text-white mb-6">
+            ← Back to Home
+          </button>
+          <div class="text-xs font-bold uppercase tracking-[0.16em] text-red-300 mb-3">Medical Leadership</div>
+          <h1 class="font-display text-3xl sm:text-5xl font-extrabold leading-tight max-w-3xl">
+            Meet Our Doctors &amp; Specialists
+          </h1>
+          <p class="text-sm sm:text-lg text-white/85 mt-4 max-w-2xl leading-relaxed">
+            Book a consultation with Dr. Gokul Sadgir or our experienced team of emergency, ICU, orthopedic, and maternity specialists.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-white hairline rounded-xl overflow-hidden shadow-sm flex flex-col justify-between">
+            <div>
+              <img src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798574029/Patient_Consultation.png" alt="Dr. Gokul Sadgir" class="w-full h-52 object-cover" />
+              <div class="p-6">
+                <span class="inline-block px-2.5 py-1 rounded-full bg-medred-soft text-medred text-[10px] font-bold uppercase mb-2">Lead Physician &amp; Surgeon</span>
+                <h2 class="font-display text-xl font-bold text-royal-dark">Dr. Gokul Sadgir</h2>
+                <p class="text-xs font-semibold text-royal mb-3">General Medicine &amp; Laparoscopic Surgery</p>
+                <p class="text-sm text-slatebody leading-relaxed">Trusted across Moshi for clear diagnosis, ethical guidance, and minimally invasive surgical care.</p>
+              </div>
+            </div>
+            <div class="p-6 pt-0">
+              <button type="button" data-open-modal data-doctor="Dr. Gokul Sadgir" data-specialty="General & Laparoscopic Surgery"
+                class="w-full py-2.5 rounded-lg bg-royal text-white text-xs font-bold hover:bg-royal-dark transition-colors">
+                Book with Dr. Gokul Sadgir
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-white hairline rounded-xl overflow-hidden shadow-sm flex flex-col justify-between">
+            <div>
+              <img src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798573349/Gemini_Generated_Image_4e7fd597f3dbb0fd.png" alt="Emergency Duty Physician" class="w-full h-52 object-cover" />
+              <div class="p-6">
+                <span class="inline-block px-2.5 py-1 rounded-full bg-royal-sky text-royal text-[10px] font-bold uppercase mb-2">24/7 Emergency</span>
+                <h2 class="font-display text-xl font-bold text-royal-dark">Emergency Duty Physician</h2>
+                <p class="text-xs font-semibold text-royal mb-3">Emergency &amp; Trauma Care</p>
+                <p class="text-sm text-slatebody leading-relaxed">Rapid triage, oxygen support, and acute stabilization available day and night.</p>
+              </div>
+            </div>
+            <div class="p-6 pt-0">
+              <button type="button" data-open-modal data-doctor="Emergency Duty Physician" data-specialty="Emergency & Trauma Care"
+                class="w-full py-2.5 rounded-lg bg-medred text-white text-xs font-bold hover:bg-medred-dark transition-colors">
+                Request Emergency Consult
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-white hairline rounded-xl overflow-hidden shadow-sm flex flex-col justify-between">
+            <div>
+              <img src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798574029/Patient_Ward.png" alt="ICU Intensivist" class="w-full h-52 object-cover" />
+              <div class="p-6">
+                <span class="inline-block px-2.5 py-1 rounded-full bg-royal-sky text-royal text-[10px] font-bold uppercase mb-2">Critical Care</span>
+                <h2 class="font-display text-xl font-bold text-royal-dark">ICU Intensivist</h2>
+                <p class="text-xs font-semibold text-royal mb-3">ICU &amp; Critical Care</p>
+                <p class="text-sm text-slatebody leading-relaxed">Dedicated critical care management with continuous multiparameter monitoring.</p>
+              </div>
+            </div>
+            <div class="p-6 pt-0">
+              <button type="button" data-open-modal data-doctor="ICU Intensivist" data-specialty="ICU & Critical Care"
+                class="w-full py-2.5 rounded-lg bg-royal text-white text-xs font-bold hover:bg-royal-dark transition-colors">
+                Enquire About ICU
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-white hairline rounded-xl overflow-hidden shadow-sm flex flex-col justify-between">
+            <div>
+              <img src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798574029/Surgical_Ward.png" alt="Orthopedic Specialist" class="w-full h-52 object-cover" />
+              <div class="p-6">
+                <span class="inline-block px-2.5 py-1 rounded-full bg-royal-sky text-royal text-[10px] font-bold uppercase mb-2">Bone &amp; Joint</span>
+                <h2 class="font-display text-xl font-bold text-royal-dark">Orthopedic Specialist</h2>
+                <p class="text-xs font-semibold text-royal mb-3">Orthopedics &amp; Joint Care</p>
+                <p class="text-sm text-slatebody leading-relaxed">Fracture care, sports injuries, arthritis management, and mobility rehabilitation.</p>
+              </div>
+            </div>
+            <div class="p-6 pt-0">
+              <button type="button" data-open-modal data-doctor="Orthopedic Specialist" data-specialty="Orthopedics & Joint Care"
+                class="w-full py-2.5 rounded-lg bg-royal text-white text-xs font-bold hover:bg-royal-dark transition-colors">
+                Book Ortho Visit
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-white hairline rounded-xl overflow-hidden shadow-sm flex flex-col justify-between">
+            <div>
+              <img src="https://res.cloudinary.com/sbdzkigq/image/upload/v1798574029/Maternity_Ward.png" alt="Gynecology & Obstetrics Consultant" class="w-full h-52 object-cover" />
+              <div class="p-6">
+                <span class="inline-block px-2.5 py-1 rounded-full bg-royal-sky text-royal text-[10px] font-bold uppercase mb-2">Maternity &amp; OBG</span>
+                <h2 class="font-display text-xl font-bold text-royal-dark">Gynecology &amp; Obstetrics Consultant</h2>
+                <p class="text-xs font-semibold text-royal mb-3">Maternity &amp; Pediatrics</p>
+                <p class="text-sm text-slatebody leading-relaxed">Antenatal care, safe deliveries, and supportive post-natal care in private suites.</p>
+              </div>
+            </div>
+            <div class="p-6 pt-0">
+              <button type="button" data-open-modal data-doctor="Gynecology & Obstetrics Consultant" data-specialty="Maternity & Pediatrics"
+                class="w-full py-2.5 rounded-lg bg-royal text-white text-xs font-bold hover:bg-royal-dark transition-colors">
+                Book Maternity Consult
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       11. MULTI-COLUMN ROYAL BLUE FOOTER
+       ========================================================= -->
+  <footer id="contact" class="bg-royal-dark text-white pt-16 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/15">
+        <div class="lg:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-lg bg-white p-1.5 flex items-center justify-center shrink-0">
+              <svg class="w-8 h-8" viewBox="0 0 80 64" fill="none">
+                <path d="M40 12C33 23 30 33 40 48C50 33 47 23 40 12Z" fill="#FFFFFF" stroke="#0F4C81" stroke-width="3" />
+                <path d="M40 48C29 44 20 34 19 20C29 22 36 31 40 48Z" fill="#EFF6FF" stroke="#0F4C81" stroke-width="2.8" />
+                <path d="M40 48C51 44 60 34 61 20C51 22 44 31 40 48Z" fill="#EFF6FF" stroke="#0F4C81" stroke-width="2.8" />
+                <path d="M38 26.5H42V29.5H45V33.5H42V36.5H38V33.5H35V29.5H38V26.5Z" fill="#DC2626" />
+              </svg>
+            </div>
+            <span class="font-display text-lg font-extrabold tracking-[0.08em] uppercase">Optilife Hospital Moshi</span>
+          </div>
+          <p class="text-sm text-white/80 leading-relaxed max-w-sm">
+            Tupe Vasti, Near Jijau Hospital, Dehu Moshi Road,<br />
+            Moshi, Pimpri-Chinchwad, Alandi, Maharashtra 412105<br />
+            <span class="text-sky-200 text-xs font-medium">Plus Code: MRHX+PCJ</span>
+          </p>
+          <div class="flex flex-wrap gap-2.5 pt-1">
+            <button id="copyAddressBtn" type="button"
+              class="px-3.5 py-2 text-xs font-semibold bg-white/10 hover:bg-white/20 border border-white/25 rounded-lg transition-colors">
+              Copy Address
+            </button>
+            <a href="https://www.google.com/maps/search/?api=1&query=Optilife+Hospital+Moshi+MRHX+PCJ" target="_blank" rel="noopener noreferrer"
+              class="px-3.5 py-2 text-xs font-semibold bg-white text-royal-dark hover:bg-royal-sky rounded-lg transition-colors">
+              Open in Google Maps
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-3 space-y-3 text-sm">
+          <div class="text-xs font-bold uppercase tracking-[0.16em] text-sky-200">Quick Links</div>
+          <ul class="space-y-2 text-white/85">
+            <li><a href="#about-page" data-page-link="about" class="hover:text-white transition-colors">About Us</a></li>
+            <li><a href="#doctors-page" data-page-link="doctors" class="hover:text-white transition-colors">Our Doctors</a></li>
+            <li><a href="#team" data-page-link="home" data-scroll-target="team" class="hover:text-white transition-colors">Our Team</a></li>
+            <li><a href="#services" data-page-link="home" data-scroll-target="services" class="hover:text-white transition-colors">Specialties &amp; Facilities</a></li>
+            <li><a href="#reviews" data-page-link="home" data-scroll-target="reviews" class="hover:text-white transition-colors">Google Reviews (4.9★)</a></li>
+            <li><a href="#faq" data-page-link="home" data-scroll-target="faq" class="hover:text-white transition-colors">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-4 space-y-3 text-sm">
+          <div class="text-xs font-bold uppercase tracking-[0.16em] text-red-300">24/7 Emergency Helpline</div>
+          <a href="tel:+917219737200" class="block font-display text-3xl font-extrabold text-white hover:text-sky-200 transition-colors">
+            072197 37200
+          </a>
+          <p class="text-xs text-white/75">Open 24 Hours · Emergency, Trauma, ICU &amp; Inpatient</p>
+          <button type="button" data-open-modal class="mt-2 px-5 py-2.5 text-xs font-bold bg-medred text-white rounded-lg hover:bg-medred-dark transition-colors">
+            Book Appointment
+          </button>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-white/65">
+        <span>© 2026 Optilife Hospital Moshi. All rights reserved.</span>
+        <span>4.9 ★ Rated · Pimpri-Chinchwad, Alandi, Maharashtra</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       FLOATING 24/7 CALL BUTTON + BACK-TO-TOP BUTTON
+       ========================================================= -->
+  <div class="fixed bottom-5 right-5 z-40 flex flex-col items-end gap-2.5">
+    <button id="scrollTopBtn" type="button" aria-label="Back to top"
+      class="hidden p-2.5 rounded-full bg-white text-royal-dark hairline shadow-md hover:bg-royal-sky transition-colors">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+      </svg>
+    </button>
+    <a href="tel:+917219737200" aria-label="Call 24/7 Emergency Helpline"
+      class="p-3.5 rounded-full bg-medred text-white shadow-lg hover:bg-medred-dark transition-colors">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+      </svg>
+    </a>
+  </div>
+
+  <!-- =========================================================
+       12. INTERACTIVE BOOKING MODAL
+       ========================================================= -->
+  <div id="bookingModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bg-white hairline rounded-2xl w-full max-w-md p-6 sm:p-8 shadow-2xl relative">
+      <button id="closeModalBtn" type="button" aria-label="Close modal" class="absolute top-4 right-4 p-1.5 text-slatebody hover:text-ink rounded-md">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div id="modalFormView">
+        <div class="text-xs font-bold uppercase tracking-[0.14em] text-medred mb-1">Optilife Hospital Moshi</div>
+        <h3 id="modalTitle" class="font-display text-2xl font-bold text-royal-dark mb-5">Book an Appointment</h3>
+
+        <form id="modalBookingForm" class="space-y-4">
+          <div>
+            <label for="mName" class="block text-xs font-semibold text-ink mb-1">Patient Name</label>
+            <input id="mName" type="text" required placeholder="Enter full name"
+              class="w-full px-3.5 py-2.5 text-sm bg-royal-mist border border-hairline rounded-lg focus:outline-none focus:border-royal" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="mPhone" class="block text-xs font-semibold text-ink mb-1">Mobile Number</label>
+              <input id="mPhone" type="tel" required pattern="[0-9]{10}" placeholder="10-digit number"
+                class="w-full px-3.5 py-2.5 text-sm bg-royal-mist border border-hairline rounded-lg focus:outline-none focus:border-royal" />
+            </div>
+            <div>
+              <label for="mDate" class="block text-xs font-semibold text-ink mb-1">Preferred Date</label>
+              <input id="mDate" type="date" required
+                class="w-full px-3.5 py-2.5 text-sm bg-royal-mist border border-hairline rounded-lg focus:outline-none focus:border-royal" />
+            </div>
+          </div>
+          <div>
+            <label for="mSpecialty" class="block text-xs font-semibold text-ink mb-1">Department</label>
+            <select id="mSpecialty" class="w-full px-3.5 py-2.5 text-sm bg-royal-mist border border-hairline rounded-lg focus:outline-none focus:border-royal">
+              <option value="General & Laparoscopic Surgery">General &amp; Laparoscopic Surgery</option>
+              <option value="Emergency & Trauma Care">Emergency &amp; Trauma Care (24/7)</option>
+              <option value="ICU & Critical Care">ICU &amp; Critical Care</option>
+              <option value="Orthopedics & Joint Care">Orthopedics &amp; Joint Care</option>
+              <option value="Maternity & Pediatrics">Maternity &amp; Pediatrics</option>
+              <option value="Diagnostics & Lab">Diagnostics &amp; Lab</option>
+            </select>
+          </div>
+          <div>
+            <label for="mDoctor" class="block text-xs font-semibold text-ink mb-1">Preferred Doctor</label>
+            <select id="mDoctor" class="w-full px-3.5 py-2.5 text-sm bg-royal-mist border border-hairline rounded-lg focus:outline-none focus:border-royal">
+              <option value="Dr. Gokul Sadgir">Dr. Gokul Sadgir</option>
+              <option value="Emergency Duty Physician">Emergency Duty Physician</option>
+              <option value="ICU Intensivist">ICU Intensivist</option>
+              <option value="Orthopedic Specialist">Orthopedic Specialist</option>
+              <option value="Gynecology & Obstetrics Consultant">Gynecology &amp; Obstetrics Consultant</option>
+            </select>
+          </div>
+          <button type="submit" class="w-full py-3 rounded-lg bg-royal text-white text-sm font-bold hover:bg-royal-dark transition-colors">
+            Confirm Appointment Request
+          </button>
+        </form>
+      </div>
+
+      <div id="modalSuccessView" class="hidden text-center py-6 space-y-4">
+        <div class="w-14 h-14 mx-auto rounded-full bg-royal-sky flex items-center justify-center">
+          <svg class="w-7 h-7 text-royal" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+          </svg>
+        </div>
+        <h3 class="font-display text-2xl font-bold text-royal-dark">Request Confirmed</h3>
+        <p id="modalSuccessText" class="text-sm text-slatebody leading-relaxed"></p>
+        <button id="modalDoneBtn" type="button" class="px-6 py-2.5 rounded-lg bg-royal text-white text-sm font-semibold hover:bg-royal-dark transition-colors">
+          Done
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-5 left-5 z-50 bg-royal-dark text-white px-4 py-3 rounded-lg shadow-lg text-sm font-medium toast-el">
+    <span id="toastMessage">Done</span>
+  </div>
+
+  <script>
+    (function () {
+      const today = new Date().toISOString().split('T')[0];
+      const mDate = document.getElementById('mDate');
+      if (mDate) mDate.value = today;
+
+      // Toast helper
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toastMessage');
+      let toastTimer = null;
+      function showToast(msg) {
+        toastMsg.textContent = msg;
+        toast.classList.remove('hidden');
+        requestAnimationFrame(() => toast.classList.add('show'));
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.remove('show');
+          setTimeout(() => toast.classList.add('hidden'), 250);
+        }, 3200);
+      }
+
+      // Slide-out Drawer
+      const drawerPanel = document.getElementById('drawerPanel');
+      const drawerBackdrop = document.getElementById('drawerBackdrop');
+      const openDrawer = () => { drawerPanel.classList.add('open'); drawerBackdrop.classList.add('open'); };
+      const closeDrawer = () => { drawerPanel.classList.remove('open'); drawerBackdrop.classList.remove('open'); };
+      document.getElementById('openDrawerBtn').addEventListener('click', openDrawer);
+      document.getElementById('closeDrawerBtn').addEventListener('click', closeDrawer);
+      drawerBackdrop.addEventListener('click', closeDrawer);
+      document.querySelectorAll('.drawer-link').forEach((el) => el.addEventListener('click', closeDrawer));
+
+      // Multi-level submenu
+      document.querySelectorAll('.submenu-toggle').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = document.getElementById(btn.getAttribute('data-submenu'));
+          if (target) target.classList.toggle('hidden');
+          const icon = btn.querySelector('svg');
+          if (icon) icon.classList.toggle('rotate-180');
+        });
+      });
+
+      // Full-Width Live Search Overlay
+      const searchItems = [
+        { title: 'Dr. Gokul Sadgir', sub: 'General Medicine & Laparoscopic Surgery', type: 'doctor', specialty: 'General & Laparoscopic Surgery', doctor: 'Dr. Gokul Sadgir' },
+        { title: '24/7 Emergency & Trauma Bay', sub: 'Call 072197 37200', type: 'service', filter: 'critical' },
+        { title: 'ICU & Critical Care', sub: 'Continuous bedside monitoring', type: 'service', filter: 'critical' },
+        { title: 'General & Laparoscopic Surgery', sub: 'Minimally invasive care', type: 'service', filter: 'surgery' },
+        { title: 'Orthopedics & Joint Care', sub: 'Fractures, trauma & joint pain', type: 'service', filter: 'surgery' },
+        { title: 'Maternity & Private Recovery Suites', sub: 'Clean, quiet inpatient rooms', type: 'service', filter: 'maternity' },
+        { title: 'Diagnostic Imaging & Pathology Lab', sub: 'Blood tests & preventive panels', type: 'service', filter: 'diagnostics' }
+      ];
+      const searchOverlay = document.getElementById('searchOverlay');
+      const liveSearchInput = document.getElementById('liveSearchInput');
+      const searchResults = document.getElementById('searchResults');
+
+      function applyFilter(filter) {
+        document.querySelectorAll('.service-filter').forEach((b) => {
+          const active = b.getAttribute('data-filter') === filter;
+          b.className = active
+            ? 'service-filter px-4 py-2 rounded-full text-xs font-bold bg-royal text-white transition-colors'
+            : 'service-filter px-4 py-2 rounded-full text-xs font-semibold bg-royal-mist text-royal-dark hairline hover:border-royal transition-colors';
+        });
+        document.querySelectorAll('.service-card').forEach((card) => {
+          card.classList.toggle('hidden', filter !== 'all' && card.getAttribute('data-category') !== filter);
+        });
+      }
+
+      function renderSearch(query) {
+        const q = (query || '').trim().toLowerCase();
+        const matches = searchItems.filter((item) =>
+          !q || item.title.toLowerCase().includes(q) || item.sub.toLowerCase().includes(q)
+        );
+        searchResults.innerHTML = matches.length
+          ? matches.map((m) => `
+              <button type="button" data-search-type="${m.type}" data-filter="${m.filter || ''}" data-specialty="${m.specialty || ''}" data-doctor="${m.doctor || ''}"
+                class="text-left p-3 rounded-lg border border-hairline bg-royal-mist hover:bg-royal-sky hover:border-royal/40 transition-colors">
+                <div class="font-semibold text-ink text-sm">${m.title}</div>
+                <div class="text-xs text-slatebody">${m.sub}</div>
+              </button>
+            `).join('')
+          : '<div class="col-span-2 text-xs text-slatebody py-3">No matching departments or doctors found.</div>';
+
+        searchResults.querySelectorAll('button').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            searchOverlay.classList.remove('open');
+            if (btn.getAttribute('data-search-type') === 'doctor') {
+              openModal(btn.getAttribute('data-specialty'), btn.getAttribute('data-doctor'));
+            } else {
+              applyFilter(btn.getAttribute('data-filter') || 'all');
+              document.getElementById('services').scrollIntoView({ behavior: 'smooth' });
+            }
+          });
+        });
+      }
+
+      document.getElementById('openSearchBtn').addEventListener('click', () => {
+        renderSearch(liveSearchInput.value);
+        searchOverlay.classList.add('open');
+        setTimeout(() => liveSearchInput.focus(), 140);
+      });
+      document.getElementById('closeSearchBtn').addEventListener('click', () => searchOverlay.classList.remove('open'));
+      liveSearchInput.addEventListener('input', (e) => renderSearch(e.target.value));
+
+      // Quick filter from hero strip
+      document.querySelectorAll('[data-quick-filter]').forEach((el) => {
+        el.addEventListener('click', () => applyFilter(el.getAttribute('data-quick-filter')));
+      });
+
+      // Booking Modal
+      const modal = document.getElementById('bookingModal');
+      const formView = document.getElementById('modalFormView');
+      const successView = document.getElementById('modalSuccessView');
+      const mSpecialty = document.getElementById('mSpecialty');
+      const mDoctor = document.getElementById('mDoctor');
+
+      function openModal(specialty, doctor) {
+        if (specialty && mSpecialty) mSpecialty.value = specialty;
+        if (doctor && mDoctor) mDoctor.value = doctor;
+        formView.classList.remove('hidden');
+        successView.classList.add('hidden');
+        modal.classList.remove('hidden');
+      }
+      function closeModal() { modal.classList.add('hidden'); }
+
+      document.querySelectorAll('[data-open-modal]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          openModal(
+            btn.getAttribute('data-specialty') || 'General & Laparoscopic Surgery',
+            btn.getAttribute('data-doctor') || 'Dr. Gokul Sadgir'
+          );
+        });
+      });
+      document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+      document.getElementById('modalDoneBtn').addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+
+      // Doctor & Specialty Finder
+      document.getElementById('finderForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const cat = document.getElementById('fSpecialty').value;
+        applyFilter(cat);
+        document.getElementById('services').scrollIntoView({ behavior: 'smooth' });
+      });
+      document.getElementById('finderBookBtn').addEventListener('click', () => {
+        const doc = document.getElementById('fDoctor').value;
+        const map = {
+          all: 'General & Laparoscopic Surgery',
+          critical: 'ICU & Critical Care',
+          surgery: 'General & Laparoscopic Surgery',
+          maternity: 'Maternity & Pediatrics',
+          diagnostics: 'Diagnostics & Lab',
+        };
+        openModal(map[document.getElementById('fSpecialty').value], doc);
+      });
+
+      // Modal form submission -> instant confirmation
+      document.getElementById('modalBookingForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('mName').value.trim();
+        document.getElementById('modalSuccessText').textContent =
+          `Thank you, ${name}. Your appointment request for ${mSpecialty.value} with ${mDoctor.value} has been received. Our Moshi front desk (072197 37200) will call you shortly to confirm your slot.`;
+        formView.classList.add('hidden');
+        successView.classList.remove('hidden');
+        e.target.reset();
+        mDate.value = today;
+      });
+
+      // Services filter tabs
+      document.querySelectorAll('.service-filter').forEach((btn) => {
+        btn.addEventListener('click', () => applyFilter(btn.getAttribute('data-filter')));
+      });
+
+      // Health Camps / Hospital Updates tabs
+      document.querySelectorAll('.tab-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const tab = btn.getAttribute('data-tab');
+          document.querySelectorAll('.tab-btn').forEach((b) => {
+            b.className = 'tab-btn px-4 py-2 text-xs font-semibold rounded-full bg-white text-royal-dark hairline hover:border-royal transition-colors';
+          });
+          btn.className = 'tab-btn px-4 py-2 text-xs font-bold rounded-full bg-royal text-white transition-colors';
+          document.getElementById('tab-camps').classList.toggle('hidden', tab !== 'camps');
+          document.getElementById('tab-updates').classList.toggle('hidden', tab !== 'updates');
+        });
+      });
+
+      // FAQ Accordion
+      document.querySelectorAll('.faq-trigger').forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+          const item = trigger.parentElement;
+          const isOpen = item.classList.contains('active');
+          document.querySelectorAll('.faq-item').forEach((i) => i.classList.remove('active'));
+          if (!isOpen) item.classList.add('active');
+        });
+      });
+
+      // Copy Address button
+      document.getElementById('copyAddressBtn').addEventListener('click', () => {
+        const address = 'Optilife Hospital Moshi, Tupe Vasti, Near Jijau Hospital, Dehu Moshi Road, Moshi, Pimpri-Chinchwad, Alandi, Maharashtra 412105 (MRHX+PCJ)';
+        const ta = document.createElement('textarea');
+        ta.value = address;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast('Address copied to clipboard.');
+        } catch (err) {
+          showToast('Tupe Vasti, Moshi, Alandi - 412105.');
+        }
+        document.body.removeChild(ta);
+      });
+
+      // Back to Top button
+      const scrollBtn = document.getElementById('scrollTopBtn');
+      window.addEventListener('scroll', () => {
+        scrollBtn.classList.toggle('hidden', window.scrollY < 400);
+      });
+      scrollBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+      // Multi-page view switcher (Home / About / Doctors)
+      const pages = {
+        home: document.getElementById('page-home'),
+        about: document.getElementById('page-about'),
+        doctors: document.getElementById('page-doctors')
+      };
+
+      function showPage(pageName, scrollTargetId) {
+        Object.keys(pages).forEach((key) => {
+          if (pages[key]) pages[key].classList.toggle('hidden', key !== pageName);
+        });
+        if (scrollTargetId) {
+          setTimeout(() => {
+            const el = document.getElementById(scrollTargetId);
+            if (el) el.scrollIntoView({ behavior: 'smooth' });
+          }, 50);
+        } else {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      }
+
+      document.querySelectorAll('[data-page-link]').forEach((el) => {
+        el.addEventListener('click', (e) => {
+          e.preventDefault();
+          const targetPage = el.getAttribute('data-page-link') || 'home';
+          const scrollTarget = el.getAttribute('data-scroll-target');
+          showPage(targetPage, scrollTarget);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
